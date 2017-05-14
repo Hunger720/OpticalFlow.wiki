@@ -16,4 +16,4 @@ Welcome to the OpticalFlow wiki!
 * [libpng](http://www.libpng.org/pub/png/libpng.html)
 
 ### Building and Compling
-+ 在opencv的源码目录
+1. 在opencv的源码目录opencv\opencv\sources\samples\cpp中有一个SimpleFlow光流算法的[demo](https://github.com/Hunger720/OpticalFlow/blob/master/OpticalFlow/simpleflow_demo.cpp)。这个demo有三个命令模式run、eval和help（默认模式）。<br>
