@@ -9,6 +9,6 @@ Welcome to the OpticalFlow wiki!
 * A Database and Evaluation Methodology for Optical Flow
 
 ### Webpages
-* [opencv 2.4.10 document](http://docs.opencv.org/2.4.10/modules/video/doc/motion_analysis_and_object_tracking.html?highlight=opticalflow)
+* [opencv 2.4.10 document](http://docs.opencv.org/2.4.10/modules/video/doc/motion_analysis_and_object_tracking.html?highlight=opticalflow#calcopticalflowsf)
 * [SimpleFlow](http://graphics.berkeley.edu/papers/Tao-SAN-2012-05/)
 * [Optical Flow Database and Evaluation](http://vision.middlebury.edu/flow/)
